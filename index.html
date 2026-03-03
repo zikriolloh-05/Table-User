@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <button class="btnAddUser">Add User</button>
+    <input type="search" class="search" placeholder="search">
+    <select name="" class="select" id="">
+        <option value="all">All</option>
+        <option value="true">Verified</option>
+        <option value="false">Rejected</option>
+    </select>
+    <dialog class="addModal">
+        <form class="addForm">
+            <h3>Add User</h3>
+            <input type="text" name="country" placeholder="Country"> 
+            <input type="text" name="age" placeholder="Age"> 
+            <input type="text" name="contact" placeholder="Contact"> 
+            <input type="text" name="adres" placeholder="Adres"> 
+            <input type="text" name="name" placeholder="Name"> 
+            <input type="text" name="image" placeholder="Image">
+            <select name="statusSelectAdd" class="statusSelectAdd" id="">
+                <option value="false">rejected</option>
+                <option value="true">verified</option>
+            </select> 
+            <button class="btnAddCancel" type="button">Cancel</button>
+            <button class="btnAddSave" type="submit">Save</button>
+        </form>
+    </dialog>
+
+
+    <dialog class="editModal">
+        <form class="editForm">
+            <h3>Add User</h3>
+            <input type="text" name="country" placeholder="Country"> 
+            <input type="text" name="age" placeholder="Age"> 
+            <input type="text" name="contact" placeholder="Contact"> 
+            <input type="text" name="adres" placeholder="Adres"> 
+            <input type="text" name="name" placeholder="Name"> 
+            <input type="text" name="image" placeholder="Image">
+            <select name="statusSelectEdit" class="statusSelectAdd" id="">
+                <option value="true">verified</option>
+                <option value="false">rejected</option>
+            </select> 
+            <button class="btnEditCancel" type="button">Cancel</button>
+            <button class="btnEditSave" type="submit">Save</button>
+        </form>
+    </dialog>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Customer Name</th>
+                <th>Contact</th>
+                <th>Age</th>
+                <th>Country</th>
+                <th>status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody class="box"></tbody>
+    </table>
+    
+    <dialog class="infoModal">
+        <div class="btnINfox">
+            <h2 class="btnx">x</h2>
+            <h3>Info</h3>
+        </div>
+        <div class="inoImaged">
+            <img src="" class="infoImage" alt="">
+            <p class="infoName"></p>
+            <p class="infoAdres"></p>
+        </div>
+        <hr>
+        <p class="infoAge"></p>
+        <p class="infoContact"></p>
+        <p class="infoCountry"></p>
+        <p class="infoStatus"></p>
+    </dialog>
+    
+
+
+    <script src="./main.js"></script>
+</body>
+</html>

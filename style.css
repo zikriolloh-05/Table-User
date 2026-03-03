@@ -1,0 +1,199 @@
+table {
+    width: 90%;
+    justify-self: center;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+tr {
+    border: 1px solid gray;
+    text-align: center;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+th {
+    height: 50px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* ? image */
+.image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+}
+
+.divName {
+    display: flex;
+    gap: 10px;
+}
+
+.divStatus {
+    position: relative;
+    top: -13px;
+}
+
+.tdAdres {
+    margin-top: 30px;
+    margin-left: -95px;
+}
+
+.tdName {
+    margin-top: 15px;
+}
+
+.addModal {
+    width: 300px;
+    border-radius: 5px;
+}
+
+.addModal input {
+    width: 95%;
+    height: 30px;
+    border-radius: 2px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.statusSelectAdd {
+    width: 97%;
+    height: 30px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btnAddCancel {
+    width: 70px;
+    height: 30px;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btnAddSave {
+    width: 70px;
+    height: 30px;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    background-color: blue;
+    cursor: pointer;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+.editModal {
+    width: 300px;
+    border-radius: 5px;
+}
+
+.editModal input {
+    width: 95%;
+    height: 30px;
+    border-radius: 2px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.statusSelectEdit {
+    width: 97%;
+    height: 30px;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btnEditCancel {
+    width: 70px;
+    height: 30px;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    background-color: black;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btnEditSave {
+    width: 70px;
+    height: 30px;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    background-color: blue;
+    cursor: pointer;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.btnAddUser {
+    width: 100px;
+    height: 30px;
+    color: white;
+    font-size: 18px;
+    border-radius: 2px;
+    border: none;
+    background-color: blue;
+    cursor: pointer;
+}
+
+.infoModal{
+    width: 250px;
+    height: 100vh;
+    margin-left: 71%;
+    border-radius: 2px;
+    /* text-align: center; */
+}
+
+.inoImaged{
+    text-align: center;
+}
+
+.btnINfox{
+    display: flex;
+    justify-content: space-between;
+}
+.btnx{
+    cursor: pointer;
+}
+
+b{
+    color: blue;
+    padding: 0px 10px 0px 5px ;
+}
+
+.select{
+    width: 100px;
+    height: 30px;
+    border-radius: 1px;
+    font-size: 17px;
+    /* background-color: rgba(255, 0, 0, 0.169); */
+}
+.search{
+    width: 200px;
+    height: 30px;
+    font-size: 18px;
+}
+
+.btnEdit{
+    border: none;
+    background-color: white;
+}
+.btnDelete{
+    border: none;
+    background-color: white;
+}
+.btnInfo{
+    border: none;
+    background-color: white;
+}
