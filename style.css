@@ -145,6 +145,7 @@ th {
     border: none;
     background-color: blue;
     cursor: pointer;
+    margin-left: 62px;
 }
 
 .infoModal{
